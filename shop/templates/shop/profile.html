@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile</title>
+</head>
+<body>
+
+<h1>{{ request.user.username }}</h1>
+
+<h2>My Products</h2>
+
+{% for product in products %}
+
+<p>
+
+{{ product.title }}
+
+</p>
+
+{% empty %}
+
+<p>No products</p>
+
+{% endfor %}
+
+</body>
+</html>
